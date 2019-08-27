@@ -2,4 +2,4 @@
 
 Just getting started with the wiki
 
-[List of cons which used or are using Zambia](Cons)
+[List of conventions which used or are using Zambia](Conventions)
