@@ -86,3 +86,15 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     The format should correspond to the **DURATION_IN_MINUTES** setting.  Typically this time is slightly less than the **STANDARD_BLOCK_LENGTH** with the difference being the time between sessions for travel, etc.
 
+* **SMTP_ADDRESS**
+
+    The IP address or machine name for Zambia to send email via SMTP.
+
+* **AUTOLOAD**
+
+    The relative path to autoload.php which effectively points to the Swift email library.
+
+* **PREF_TTL_SESNS_LMT**
+
+    Set to an integer.  The limit for the partipants to set as prefered total number of sessions.
+
