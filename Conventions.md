@@ -7,6 +7,6 @@
 * [Confluence](http://parsec-sff.org/confluence/) 2017-2019+ ???
 * [CostumeCon 37](http://costumecon37.com) 2019
 * [DetCon1](https://en.wikipedia.org/wiki/Detcon1) 2014 (NASFIC in Detroit)
-* [Lunacon](http://2017.lunacon.org) 2013-2014???
+* [Lunacon](http://2017.lunacon.org) 2013-2014, 2016-2017 (Was not held in 2015 and not held since 2017)
 * [Readercon](http://readercon.org) 2018-2019+
 
