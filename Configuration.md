@@ -98,3 +98,43 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     Set to an integer.  The limit for the partipants to set as prefered total number of sessions.
 
+* **PREF_DLY_SESNS_LMT**
+
+    Set to an integer.  The limit for the partipants to set as maximum number of sessions for any day.
+
+* **AVAILABILITY_ROWS**
+
+    Set to an integer.  The number of rows to render where participants specify their availability for particular days and times.
+
+* **MAX_BIO_LEN**
+
+    Set to an integer.  The maximum permitted length in characters for a participant biography.
+
+* **MY_AVAIL_KIDS**
+
+    Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature[*](Vestigial-Features) on participant "Availability" page asking participants how many children they will be bringing to childrens' programming or activities.
+
+* **ENABLE_SHARE_EMAIL_QUESTION**
+
+Set to TRUE or FALSE.  If TRUE, activates a question on participant "Profile" page asking participants if they are willing to share their email address with other participants with whom they share panels.
+
+* **ENABLE_USE_PHOTO_QUESTION**
+
+Set to TRUE or FALSE.  If TRUE, activates a question asking participants on participant "Profile" page if they are willing to allow their photos to be taken at con and used for marketing.
+
+* **ENABLE_BESTWAY_QUESTION**
+
+Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature on participant "Profile" page asking participants the best way to reach them: email, phone, or postal mail.
+
+
+### Vestigial Features
+
+These features have not been used, tested, or supported in many years so may not work reliably.
+
+
+
+
+
+
+
+
