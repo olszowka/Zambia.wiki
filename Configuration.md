@@ -112,25 +112,24 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
 * **MY_AVAIL_KIDS**
 
-    Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature[*](Vestigial-Features) on participant "Availability" page asking participants how many children they will be bringing to childrens' programming or activities.
+    Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature[*](###Vestigial-Features) on participant "Availability" page asking participants how many children they will be bringing to childrens' programming or activities.
 
 * **ENABLE_SHARE_EMAIL_QUESTION**
 
-Set to TRUE or FALSE.  If TRUE, activates a question on participant "Profile" page asking participants if they are willing to share their email address with other participants with whom they share panels.
+    Set to TRUE or FALSE.  If TRUE, activates a question on participant "Profile" page asking participants if they are willing to share their email address with other participants with whom they share panels.
 
 * **ENABLE_USE_PHOTO_QUESTION**
 
-Set to TRUE or FALSE.  If TRUE, activates a question asking participants on participant "Profile" page if they are willing to allow their photos to be taken at con and used for marketing.
+    Set to TRUE or FALSE.  If TRUE, activates a question asking participants on participant "Profile" page if they are willing to allow their photos to be taken at con and used for marketing.
 
 * **ENABLE_BESTWAY_QUESTION**
 
-Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature on participant "Profile" page asking participants the best way to reach them: email, phone, or postal mail.
+    Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature[*](###Vestigial-Features) on participant "Profile" page asking participants the best way to reach them: email, phone, or postal mail.
 
 
 ### Vestigial Features
 
-These features have not been used, tested, or supported in many years so may not work reliably.
-
+Features linking here have not been used, tested, or supported in many years so may not work reliably.
 
 
 
