@@ -1,6 +1,6 @@
 # List of cons which are using or have used Zambia
 
-* [Anticipation](https://www.anticipationsf.ca) 2007 (Worldcon in Montreal)
+* [Anticipation](https://www.anticipationsf.ca) 2009 (Worldcon in Montreal)
 * [Arisia](https://www.arisia.org) 2007-2019+
 * [Balticon](https://www.balticon.org/wp54/) 2018-2019+
 * [Capricon](https://www.capricon.org) 2017-2019+
