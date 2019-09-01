@@ -126,11 +126,43 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     Set to TRUE or FALSE.  If TRUE, activates an old, no longer used feature[*](###Vestigial-Features) on participant "Profile" page asking participants the best way to reach them: email, phone, or postal mail.
 
+* **BILINGUAL**
+
+    Set to "TRUE" or "FALSE".  If TRUE, activates an old, no longer used feature[*](###Vestigial-Features) whereby several fields have two copies, one for each of two languages.
+
+* **SECOND_LANG**
+
+    AS part of an old, no longer used feature[*](###Vestigial-Features) specifies name of alternate (non-English) language.
+
+* **SECOND_TITLE_CAPTION**
+
+    AS part of an old, no longer used feature[*](###Vestigial-Features) specifies name of form caption for alternate Session title in alternate language.
+
+* **SECOND_DESCRIPTION_CAPTION**
+
+    AS part of an old, no longer used feature[*](###Vestigial-Features) specifies name of form caption for alternate Session description in alternate language.
+
+* **SECOND_BIOGRAPHY_CAPTION**
+
+    AS part of an old, no longer used feature[*](###Vestigial-Features) specifies name of form caption for alternate participant biography in alternate language.
+
+* **BASESESSIONDIR**
+
+    Completely vestigial.  No longer does anything, but needs to be defined to prevent error.
+
+* **SHOW_BRAINSTORM_LOGIN_HINT** 
+
+    Set to TRUE or FALSE.  This activates a hint on the login page which allows users to anonymously log in to create and view sessions as part of brainstorming process.  Should be used only if brainstorm functionality is activated.
+
+* **REG_URL**
+
+    The registration URL which will be shown to participants telling them where to update their contact information.
+
+
 
 ### Vestigial Features
 
 Features linking here have not been used, tested, or supported in many years so may not work reliably.
-
 
 
 
