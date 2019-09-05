@@ -26,10 +26,6 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     Name of convention, which will appear on various pages in Zambia.
 
-* **ADMIN_EMAIL**
-
-    No longer used.
-
 * **BRAINSTORM_EMAIL**
 
     Appears on some "mailto: links on some brainstorm pages.
@@ -37,10 +33,6 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 * **PROGRAM_EMAIL**
 
     Appears in many "mailto: links throughout Zambia.
-
-* **REG_EMAIL**
-
-    No longer used.
 
 * **CON_NUM_DAYS**
 
