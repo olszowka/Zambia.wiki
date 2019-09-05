@@ -44,7 +44,7 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
 * **CON_NUM_DAYS**
 
-    Set to a number between 1-8 representing the length of the convention.
+    Set to a number between 1-8 representing the length of the convention.  Changing this after data has been entered will result in inconsistencies or possibly errors.
 
 * **PHP_DEFAULT_TIMEZONE**
 
@@ -52,7 +52,7 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
 * **CON_START_DATIM**
 
-    Set to mysql format date-time of the beginning of the convention.  For multi-day cons, use midnight prior to the first session you want to schedule in Zambia.
+    Set to mysql format date-time of the beginning of the convention.  For multi-day cons, use midnight prior to the first session you want to schedule in Zambia.  Changing this after data has been entered will result in inconsistencies or possibly errors.
 
 * **DAY_CUTOFF_HOUR**
 
@@ -80,7 +80,7 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
 * **DURATION_IN_MINUTES**
 
-    Set to "TRUE" or "FALSE".  If true, durations on "Edit Sessions" page will appear and be interpreted as nnn minutes.  If false, they will appear as h:mm.
+    Set to "TRUE" or "FALSE".  If true, durations on "Edit Sessions" page will appear and be interpreted as nnn minutes.  If false, they will appear as h:mm. Changing this after data has been entered will result in inconsistencies or possibly errors.
 
 * **DEFAULT_DURATION**
 
@@ -158,7 +158,6 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 ### Vestigial Features
 
 Features linking here have not been used, tested, or supported in many years so may not work reliably.
-
 
 
 
