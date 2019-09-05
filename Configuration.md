@@ -146,10 +146,6 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     AS part of an old, no longer used feature[*](###Vestigial-Features) specifies name of form caption for alternate participant biography in alternate language.
 
-* **BASESESSIONDIR**
-
-    Completely vestigial.  No longer does anything, but needs to be defined to prevent error.
-
 * **SHOW_BRAINSTORM_LOGIN_HINT** 
 
     Set to TRUE or FALSE.  This activates a hint on the login page which allows users to anonymously log in to create and view sessions as part of brainstorming process.  Should be used only if brainstorm functionality is activated.
@@ -157,7 +153,6 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 * **REG_URL**
 
     The registration URL which will be shown to participants telling them where to update their contact information.
-
 
 
 ### Vestigial Features
