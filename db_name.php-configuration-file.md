@@ -1,0 +1,1 @@
+# db_name.php configuration file
