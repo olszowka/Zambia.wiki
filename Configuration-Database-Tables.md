@@ -12,6 +12,6 @@ This table contains all locations you will schedule in Zambia, not just physical
 
 Required fields: `roomid` (auto generated), `roomname`, `display_order`, `is_scheduled`
 
-`is_scheduled` which rooms appear on the _Maintain Room Schedule_ and _Grid Scheduler_ pages.
+`is_scheduled` set to 1 to have room appear on the _Maintain Room Schedule_ and _Grid Scheduler_ pages.
 
 The rest of the fields are optional and just appear on the top of the _Maintain Room Schedule_ page as reference into and also appear in some reports.
