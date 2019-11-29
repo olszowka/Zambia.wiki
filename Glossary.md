@@ -2,6 +2,11 @@
 
     a property of a session which represents a portion of the organizational structure of the con. Specifying the
 division of a session is merely to enable reports to be limited to a division for convenience.
+
+* **Publication Characteristic**
+
+    a property of a session which may be used for any purpose.  The set of possible publication characteristics is configurable and then each session may be designated as having any number of them or none.  Essentially they are tags.
+
 * **Publication Status**
 
     a property of a session which specifies whether the session will be included in publications intended for
