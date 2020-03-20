@@ -8,6 +8,8 @@ Just getting started with the wiki
 
 [Basic User Types](Basic-User-Types)
 
+[Report Sorting](Report-Sorting)
+
 [Glossary](Glossary)
 
 ### Details
