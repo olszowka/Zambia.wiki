@@ -2,7 +2,7 @@ Report sorting uses DataTables (https://datatables.net).
 
 In order to enable and configure DataTables for a report (which adds sorting, paging, etc.) do the following:
 1. Add id="reportTable"  to the main table element of the report.
-2. Surround header rows with <thead></thead> element.
+2. Surround header rows of table with `<thead></thead>` element and body rows with `<tbody></tbody>` element.
 3. Add $report['columns'] = array(...) to the specification of the report.  There must be an element of this array for each column in the table, though null is an acceptable element.
 4. Configure a column by making a subarray for the column (as a element of the array above)
 5. Example options are "visible", "orderable", "orderData", "Width"
