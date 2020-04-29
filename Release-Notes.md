@@ -74,3 +74,16 @@ In several places where the user could search sessions on session title, the tit
 **Application Notes**
 
 None.
+
+<br/>
+
+## PR 53&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-03-30
+### Code cleanup.
+**Summary**
+
+This change is entirely a refactoring of the code to make it more maintainable.  There is no functional change. Some unused files were deleted.
+
+**Application Notes**
+
+None.
+
