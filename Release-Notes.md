@@ -87,3 +87,14 @@ This change is entirely a refactoring of the code to make it more maintainable. 
 
 None.
 
+<br/>
+
+## PR 51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-03-15
+### Miscellaneous bug fixes.
+**Summary**
+
+The most significant change cleans up syntax of some mySQL queries to avoid errors on newer versions.
+
+**Application Notes**
+
+None.
