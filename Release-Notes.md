@@ -63,3 +63,14 @@ None.
 
 None.
 
+<br/>
+
+## PR 54&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-04-05
+### Fix bug with title searches.
+**Summary**
+
+In several places where the user could search sessions on session title, the title constraint was not actually applied to the query.  This bug has been fixed.
+
+**Application Notes**
+
+None.
