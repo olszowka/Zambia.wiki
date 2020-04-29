@@ -10,6 +10,8 @@ No visible functionality change; only preparatory work on DB Schema.
 
 1. Apply the db patch script 49_phases.sql to your database.
 
+<br/>
+
 ## PR 59&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-04-19
 ### Make ability for staff to edit user password configurable.
 **Summary**
@@ -21,6 +23,9 @@ There is a new permission atom which controls which staff may edit user password
 1. Apply the db patch script 48_password_reset_optional.sql to your database.
 1. Insert rows into the table Permissions to associate any UserRoles you want with permatomid 18 so those users may edit passwords.
 
+
+<br/>
+
 ## PR 57&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-04-19
 ### Clean up various bugs.
 **Summary**
@@ -31,5 +36,16 @@ There is a new permission atom which controls which staff may edit user password
 
 **Application Notes**
 
-1. None.
+None.
 
+<br/>
+
+## PR 56&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-04-13
+### Refactor XSL Transformations.
+**Summary**
+
+This change is entirely a refactoring of the code to make it more maintainable.  There is no functional change.
+
+**Application Notes**
+
+None.
