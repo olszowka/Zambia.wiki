@@ -20,3 +20,16 @@ No visible functionality change; only preparatory work on DB Schema.
 **Application Notes**
 
 1. Apply the db patch script 49_phases.sql to your database.
+
+## PR 57
+### Clean up various bugs.
+**Summary**
+
+1. Make various brainstorm views of sessions compatible with recent change to display tags in more places.
+1. Fix problem where _Notes for Program Staff_ on Assign Participants page wasn't saving.
+1. Small changes to remove deprecated PHP syntax.
+
+**Application Notes**
+
+1. None.
+
