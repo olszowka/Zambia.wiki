@@ -49,3 +49,17 @@ This change is entirely a refactoring of the code to make it more maintainable. 
 **Application Notes**
 
 None.
+
+<br/>
+
+## PR 55&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-04-13
+### Refactor header rendering code.
+**Summary**
+
+1. This change is primarily a refactoring of the code to make it more maintainable.
+1. All code to handle window resizing has been removed and replaced with use of flexbox styling. Therefore Zambia no longer supports IE browser < version 11.
+
+**Application Notes**
+
+None.
+
