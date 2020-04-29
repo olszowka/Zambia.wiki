@@ -30,7 +30,7 @@ There is a new permission atom which controls which staff may edit user password
 ### Clean up various bugs.
 **Summary**
 
-1. Make various brainstorm views of sessions compatible with recent change to display tags in more places.
+1. Make various brainstorm views of sessions compatible with recent change to display tags in more places. [PR 49](#pr-492020-03-28)
 1. Fix problem where _Notes for Program Staff_ on Assign Participants page wasn't saving.
 1. Small changes to remove deprecated PHP syntax.
 
@@ -89,6 +89,22 @@ None.
 
 <br/>
 
+## PR 49&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-03-28
+### Add tags functionality.
+**Summary**
+
+1. Rename Publication Characteristics/PubChars to Tags throughout Zambia including schema.
+2. Add filtering by tags on many searches of sessions.
+3. Add display of tags in many places.
+4. Remove some superfluous reports
+
+**Application Notes**
+
+1. Apply the db patch script 47_tags.sql to your database.
+1. If you are using Brainstorm functionality, do not use this version of code without also using [PR 57](#pr-572020-04-19) which fixes some bugs with this PR.
+
+<br/>
+
 ## PR 51&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-03-15
 ### Miscellaneous bug fixes.
 **Summary**
@@ -98,3 +114,4 @@ The most significant change cleans up syntax of some mySQL queries to avoid erro
 **Application Notes**
 
 None.
+
