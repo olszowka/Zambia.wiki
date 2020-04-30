@@ -126,3 +126,17 @@ Fixed missing column from the Rooms table in SampleDbase.dump and DemoDbase.dump
 **Application Notes**
 
 None.
+
+<br/>
+
+## PR 44&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-12-04
+### Fix bugs from recent refactor.
+**Summary**
+
+1.
+1. Significant stylesheet edits
+1. Delete unused file
+
+**Application Notes**
+
+None.
