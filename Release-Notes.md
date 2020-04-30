@@ -133,10 +133,26 @@ None.
 ### Fix bugs from recent refactor.
 **Summary**
 
-1.
+1. Fixes bugs with [PR 43](#pr-432019-11-24)
 1. Significant stylesheet edits
 1. Delete unused file
 
 **Application Notes**
 
 None.
+
+<br/>
+
+## PR 43&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-11-24
+### Add searching within large dropdowns plus refactoring.
+**Summary**
+
+1. Add searching within large dropdowns on several pages with choices front end library.
+1. Refactor file structure of js and css files.
+1. Delete files from unused front end libaries
+
+**Application Notes**
+
+1. Do not use this version of code without also using [PR 44](#pr-442019-12-04) which fixes some bugs with this PR.
+
+
