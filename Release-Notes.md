@@ -115,3 +115,14 @@ The most significant change cleans up syntax of some mySQL queries to avoid erro
 
 None.
 
+<br/>
+
+## PR 47&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-12-17
+### Fix Rooms table in DB creation scripts.
+**Summary**
+
+Fixed missing column from the Rooms table in SampleDbase.dump and DemoDbase.dump.
+
+**Application Notes**
+
+None.
