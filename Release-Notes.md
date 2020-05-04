@@ -168,4 +168,29 @@ Reports can now access global constants from db_name.php.
 1. No standard reports use this capability.  It is available for custom reports.
 1. webpages/reports/configurable_report_sample.php is an example of how to use this capability in a report.
 
+<br/>
+
+## PR 33&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-10-11
+### Remove broken links in navbar and display user roles in 3 columns.
+**Summary**
+
+1. The link on the leftmost of the navbar worked only one a few apache/php configurations and was unreliable.  It has been removed entirely.
+1. The roles on the participants general interests page now display in 3 columns.
+
+**Application Notes**
+
+None.
+
+<br/>
+
+## PR 30&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-10-03
+### Move css files to css directory.
+**Summary**
+
+This change is entirely a refactoring of the code to make it more maintainable.  There is no functional change. Some files were moved.
+
+**Application Notes**
+
+None.
+
 
