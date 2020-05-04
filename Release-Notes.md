@@ -155,4 +155,17 @@ None.
 
 1. Do not use this version of code without also using [PR 44](#pr-442019-12-04) which fixes some bugs with this PR.
 
+<br/>
+
+## PR 42&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-11-16
+### Add support for global XSLT parameters in reports.
+**Summary**
+
+Reports can now access global constants from db_name.php.
+
+**Application Notes**
+
+1. No standard reports use this capability.  It is available for custom reports.
+1. webpages/reports/configurable_report_sample.php is an example of how to use this capability in a report.
+
 
