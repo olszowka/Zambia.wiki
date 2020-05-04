@@ -193,4 +193,18 @@ This change is entirely a refactoring of the code to make it more maintainable. 
 
 None.
 
+<br/>
+
+## PR 29&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-09-30
+### Fix several small bugs, mostly in brainstorm section.
+**Summary**
+
+1. Fix some actual small bugs, mostly in brainstorm section.
+1. Fix a few misspellings in text.
+1. Reformat a bunch of code with inconsistent whitespace.
+
+**Application Notes**
+
+None.
+
 
