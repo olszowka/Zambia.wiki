@@ -207,4 +207,18 @@ None.
 
 None.
 
+<br/>
+
+## PR 28&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-09-25
+### Update some custom text entries and some validation entries.
+**Summary**
+
+1. Update custom text entries in the db creation scripts.
+1. Change validation for divisionid for sessions.
+
+**Application Notes**
+
+Ensure that divisionid 99 is configured as "unspecified" in your database.
+
+
 
