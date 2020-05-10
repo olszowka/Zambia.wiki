@@ -231,3 +231,17 @@ Bug fixes and code cleanup with brainstorm functionality.
 **Application Notes**
 
 None.
+
+<br/>
+
+## PR 23&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-02-05
+### Complete overhaul of report engine
+**Summary**
+
+1. All specification and configuration for each report is now contained in a single file per report.  This arrangement facilitates maintaining a branch with customized reports.
+2. Reports which output CSV are included in the same report engine and configuration mechanism.
+3. There is a command to rebuild the report menus after any changes to report configuration which affects them.
+
+**Application Notes**
+
+The application notes for this change have their own [document.](https://github.com/olszowka/Zambia/blob/master/New%20Report%20Engine.md)
