@@ -220,5 +220,14 @@ None.
 
 Ensure that divisionid 99 is configured as "unspecified" in your database.
 
+<br/>
 
+## PR 27&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2019-09-16
+### Bug fixes and code cleanup with brainstorm functionality.
+**Summary**
 
+Bug fixes and code cleanup with brainstorm functionality.
+
+**Application Notes**
+
+None.
