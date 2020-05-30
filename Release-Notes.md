@@ -1,5 +1,18 @@
 Zambia does have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 65&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
+### Incorporate Guzzle to repo.
+**Summary**
+
+No functionality change, yet.
+Guzzle is necessary to use reCAPTCHA for self-service password reset.
+
+**Application Notes**
+
+None.
+
+<br/>
+
 ## PR 64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
 ### Incorporate Swift mailer to repo.
 **Summary**
