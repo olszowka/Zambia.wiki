@@ -1,5 +1,21 @@
 Zambia does have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 66&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
+### Allow users to reset their own email.
+**Summary**
+
+There is now a link on the login page which takes users to a page where they can reset their own passwords.
+
+Users must know their badgeid/userid and have a valid email stored in the CongoDump table which they know.
+
+**Application Notes**
+
+1. You must configure an email relay for Zambia to use.
+1. You must configure a from address to be used for the password reset email.
+1. You must subscribe to reCAPTCHA service and configure it for Zambia to use.
+
+<br/>
+
 ## PR 65&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
 ### Incorporate Guzzle to repo.
 **Summary**
