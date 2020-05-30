@@ -13,6 +13,8 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
 1. You must configure an email relay for Zambia to use.
 1. You must configure a from address to be used for the password reset email.
 1. You must subscribe to reCAPTCHA service and configure it for Zambia to use.
+1. You may disable staff resetting user email because it is no longer necessary.
+1. This change requires recent changes [PR 65](#pr-652020-05-30) and [PR 64](#pr-652020-05-30).
 
 <br/>
 
@@ -25,7 +27,7 @@ Guzzle is necessary to use reCAPTCHA for self-service password reset.
 
 **Application Notes**
 
-None.
+This change is required for change [PR 66](#pr-662020-05-30).
 
 <br/>
 
@@ -39,7 +41,8 @@ Swift is necessary to send email for self-service password reset and email merge
 **Application Notes**
 
 1. There are two more optional parameters for mail relay configuration
-2. If you had already installed swift, you can delete the version you installed.
+1. If you had already installed swift, you can delete the version you installed.
+1. This change is required for change [PR 66](#pr-662020-05-30).
 
 <br/>
 
