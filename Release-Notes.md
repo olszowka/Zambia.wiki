@@ -1,5 +1,19 @@
 Zambia does have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 64&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
+### Incorporate Swift mailer to repo.
+**Summary**
+
+No visible functionality change; Change behind the scenes.
+Swift is necessary to send email for self-service password reset and email merge to participants.
+
+**Application Notes**
+
+1. There are two more optional parameters for mail relay configuration
+2. If you had already installed swift, you can delete the version you installed.
+
+<br/>
+
 ## PR 58&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-04-23
 ### DB cleanup for upcoming Admin Phases change.
 **Summary**
