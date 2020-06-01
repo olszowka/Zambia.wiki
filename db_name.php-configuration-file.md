@@ -142,6 +142,45 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     The registration URL which will be shown to participants telling them where to update their contact information.
 
+* **USER_ID_PROMPT**
+
+    The label which will be applied to the `badgeid` field in forms.  You may want to call it "User ID" instead of "Badge ID".
+
+* **RESET_PASSWORD_SELF**
+
+    Set to TRUE or FALSE.  Whether user may reset his own password via email link.  See release notes for PR 66 regarding requirements and configuration for this capability.
+
+* **ROOT_URL**
+
+    The base URL to reach this server including trailing /.  This parameter is used only for resetting password via email.
+
+* **PASSWORD_RESET_LINK_TIMEOUT**
+
+    How long before the emailed password reset link times out.  See [https://www.php.net/manual/en/dateinterval.construct.php](https://www.php.net/manual/en/dateinterval.construct.php) for format. This parameter is used only for resetting password via email.
+
+* **PASSWORD_RESET_LINK_TIMEOUT_DISPLAY**
+
+    Text description of `PASSWORD_RESET_LINK_TIMEOUT` to explain to users. This parameter is used only for resetting password via email.
+
+* **RECAPTCHA_SITE_KEY**
+
+    Parameter from your Google reCAPTCHA account. This parameter is used only for resetting password via email.
+
+* **RECAPTCHA_SERVER_KEY**
+
+    Parameter from your Google reCAPTCHA account. This parameter is used only for resetting password via email.
+
+* **PASSWORD_RESET_FROM_EMAIL**
+    
+    From address to be used for password reset emails. This parameter is used only for resetting password via email.
+
+* **ENCRYPT_KEY**
+
+    Used for encrypting hidden inputs.  One suggestion for this is to use [https://passwordsgenerator.net](https://passwordsgenerator.net) and set it to generate a 64 character alphanumeric-only password.
+
+* **DEFAULT_USER_PASSWORD**
+
+    If your deployment creates users with a default password, specify it here.  
 
 ### Vestigial Features
 
