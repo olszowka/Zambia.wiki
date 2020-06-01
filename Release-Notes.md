@@ -10,6 +10,7 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
 
 **Application Notes**
 
+1. Apply the db patch script `50_password_reset_self.sql` to your database.
 1. You must configure an email relay for Zambia to use.
 1. You must configure a from address to be used for the password reset email.
 1. You must subscribe to reCAPTCHA service and configure it for Zambia to use.
@@ -54,7 +55,7 @@ No visible functionality change; only preparatory work on DB Schema.
 
 **Application Notes**
 
-1. Apply the db patch script 49_phases.sql to your database.
+1. Apply the db patch script `49_phases.sql` to your database.
 
 <br/>
 
@@ -66,7 +67,7 @@ There is a new permission atom which controls which staff may edit user password
 
 **Application Notes**
 
-1. Apply the db patch script 48_password_reset_optional.sql to your database.
+1. Apply the db patch script `48_password_reset_optional.sql` to your database.
 1. Insert rows into the table Permissions to associate any UserRoles you want with permatomid 18 so those users may edit passwords.
 
 
