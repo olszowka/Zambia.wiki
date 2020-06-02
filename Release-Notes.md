@@ -1,7 +1,20 @@
 Zambia does have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-06-01
+### Make default password configurable.
+**Summary**
+
+For deployments which use an initial default password when creating new users, it is no longer hard coded to "changeme".  It is now configurable.
+
+**Application Notes**
+
+1. If your deployment creates new users with an initial default password, you may now configure that password in `db_name.php`.
+1. This change fixes a bug with data_tables js code inclusion from change [PR 66](#pr-662020-05-30).
+
+<br/>
+
 ## PR 66&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
-### Allow users to reset their own email.
+### Allow users to reset their own passwords via email.
 **Summary**
 
 There is now a link on the login page which takes users to a page where they can reset their own passwords.
@@ -15,7 +28,10 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
 1. You must configure a from address to be used for the password reset email.
 1. You must subscribe to reCAPTCHA service and configure it for Zambia to use.
 1. You may disable staff resetting user email because it is no longer necessary.
+1. If you use a default password when creating users, that is no longer necessary.  Have users use
+this password reset mechanism to set their initial password.
 1. This change requires recent changes [PR 65](#pr-652020-05-30) and [PR 64](#pr-652020-05-30).
+1. Do not use this version of code without also using [PR 67](#pr-672020-06-01) which fixes a bugs with this PR.
 
 <br/>
 
