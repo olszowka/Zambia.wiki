@@ -1,4 +1,4 @@
-Zambia does have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
+Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
 ## PR 67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-06-01
 ### Make default password configurable.
