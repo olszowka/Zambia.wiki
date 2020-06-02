@@ -24,14 +24,16 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
 **Application Notes**
 
 1. Apply the db patch script `50_password_reset_self.sql` to your database.
-1. You must configure an email relay for Zambia to use.
-1. You must configure a from address to be used for the password reset email.
-1. You must subscribe to reCAPTCHA service and configure it for Zambia to use.
-1. You may disable staff resetting user email because it is no longer necessary.
-1. If you use a default password when creating users, that is no longer necessary.  Have users use
-this password reset mechanism to set their initial password.
 1. This change requires recent changes [PR 65](#pr-652020-05-30) and [PR 64](#pr-652020-05-30).
 1. Do not use this version of code without also using [PR 67](#pr-672020-06-01) which fixes a bugs with this PR.
+1. In order to enable users to reset their own passwords by email link you must...
+    1. ... configure an email relay for Zambia to use.
+    1. ... configure a from address to be used for the password reset email.
+    1. ... subscribe to reCAPTCHA service and configure it for Zambia to use.
+    1. ... enable the feature in `db_name.php`
+1. If you do enable users to reset their own passwords you may...
+    1. ... disable staff resetting user email because it is no longer necessary.
+    1. ... create news users **without** a default initial password because that is no longer necessary.  Instead, have users use this password reset mechanism to set their initial password.
 
 <br/>
 
