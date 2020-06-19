@@ -13,7 +13,7 @@ For deployments which use an initial default password when creating new users, i
 
 <br/>
 
-## PR 66&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
+## PR 69&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-06-18
 ### Allow users to reset their own passwords via email.
 **Summary**
 
@@ -25,7 +25,6 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
 
 1. Apply the db patch script `50_password_reset_self.sql` to your database.
 1. This change requires recent changes [PR 65](#pr-652020-05-30) and [PR 64](#pr-652020-05-30).
-1. Do not use this version of code without also using [PR 67](#pr-672020-06-01) which fixes a bugs with this PR.
 1. In order to enable users to reset their own passwords by email link you must...
     1. ... configure an email relay for Zambia to use.
     1. ... configure a from address to be used for the password reset email.
@@ -34,8 +33,12 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
 1. If you do enable users to reset their own passwords you may...
     1. ... disable staff resetting user email because it is no longer necessary.
     1. ... create news users **without** a default initial password because that is no longer necessary.  Instead, have users use this password reset mechanism to set their initial password.
+1. This change fixes a bug with which allows staff page content to be displayed even if the user is logged out from change [PR 55](#pr-552020-04-13).
+
 
 <br/>
+
+Disregard PR's 66-68; They had bugs and were reverted.
 
 ## PR 65&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-05-30
 ### Incorporate Guzzle to repo.
@@ -126,7 +129,8 @@ None.
 
 **Application Notes**
 
-None.
+1. This PR has a bug which allows staff page contents to be displayed even if the user is logged out.  It is fixed by [PR 69](#pr-692020-06-18).
+
 
 <br/>
 
