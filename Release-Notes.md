@@ -1,6 +1,6 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
-## PR 67&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-06-01
+## PR 70&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-07-10
 ### Make default password configurable.
 **Summary**
 
@@ -9,7 +9,6 @@ For deployments which use an initial default password when creating new users, i
 **Application Notes**
 
 1. If your deployment creates new users with an initial default password, you may now configure that password in `db_name.php`.
-1. This change fixes a bug with data_tables js code inclusion from change [PR 66](#pr-662020-05-30).
 
 <br/>
 
