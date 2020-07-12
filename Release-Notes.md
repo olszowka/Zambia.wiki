@@ -1,5 +1,18 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-07-11
+### New page for controlling which phases are current.
+**Summary**
+
+There is a new admin page you can use to edit which pages are current.
+
+**Application Notes**
+
+1. Apply the db patch script `51_admin_phases.sql` to your database.
+1. Ensure the users you want to be able to administer the phases have the "Administrator" role.
+
+<br/>
+
 ## PR 70&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-07-10
 ### Make default password configurable.
 **Summary**
