@@ -1,5 +1,18 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 71&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-07-13
+### Improve password security.
+**Summary**
+
+The algorythm for hashing passwords is now more secure.  Some other code related to passwords has also been made more secure.
+
+**Application Notes**
+
+1. Applying this code change will break everyone's stored passwords!
+1. Apply the db patch script `52_password_security.sql` to your database.
+
+<br/>
+
 ## PR 61&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-07-11
 ### New page for controlling which phases are current.
 **Summary**
