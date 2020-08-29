@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 73&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-08-29
+### New add user script.
+**Summary**
+
+A new script has been added to add users and hash their passwords with new algorithm.
+
+**Application Notes**
+
+1. The new script takes CSV files of users to be added and is somewhat more flexible than the previous script.
+
+<br/>
+
 ## PR 71&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-07-13
 ### Improve password security.
 **Summary**
