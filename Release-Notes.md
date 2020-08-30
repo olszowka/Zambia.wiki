@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 72&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-08-30
+### Tweak two previous db migration scripts.
+**Summary**
+
+Two previous db migration scripts were modified to fix problems with the case of table names.
+
+**Application Notes**
+
+1. The fix affects only MySQL servers with case sensitive identifiers enabled.
+
+<br/>
+
 ## PR 73&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-08-29
 ### New add user script.
 **Summary**
@@ -35,6 +47,7 @@ There is a new admin page you can use to edit which pages are current.
 
 1. Apply the db patch script `51_admin_phases.sql` to your database.
 1. Ensure the users you want to be able to administer the phases have the "Administrator" role.
+1. If your db has case sensitive identifiers enabled, see [PR 72](#pr-722020-08-30) for a fixed version of the db migration script.
 
 <br/>
 
@@ -114,6 +127,7 @@ No visible functionality change; only preparatory work on DB Schema.
 **Application Notes**
 
 1. Apply the db patch script `49_phases.sql` to your database.
+1. If your db has case sensitive identifiers enabled, see [PR 72](#pr-722020-08-30) for a fixed version of the db migration script.
 
 <br/>
 
@@ -127,7 +141,6 @@ There is a new permission atom which controls which staff may edit user password
 
 1. Apply the db patch script `48_password_reset_optional.sql` to your database.
 1. Insert rows into the table Permissions to associate any UserRoles you want with permatomid 18 so those users may edit passwords.
-
 
 <br/>
 
@@ -167,7 +180,6 @@ None.
 **Application Notes**
 
 1. This PR has a bug which allows staff page contents to be displayed even if the user is logged out.  It is fixed by [PR 69](#pr-692020-06-18).
-
 
 <br/>
 
