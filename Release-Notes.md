@@ -1,5 +1,18 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-05
+### Initial support for Bootstrap 4 and JQuery 3.5.
+**Summary**
+
+3 pages were cut over to Bootstrap 4 and JQuery 3.5.
+Initial support for more flexible configuration for how your con uses Tracks and Tags.
+
+**Application Notes**
+
+1. Add an entry for "TRACK_TAG_USAGE" in your `db_name.php` configuration file and select one of the four options described in `db_name_sample.php`.
+
+<br/>
+
 ## PR 72&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-08-30
 ### Tweak two previous db migration scripts.
 **Summary**
