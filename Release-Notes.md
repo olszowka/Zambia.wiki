@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 74&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-05
+### Fix bug with Admin Participants page which affects Chrome browsers.
+**Summary**
+
+On Chrome browsers, if there were more results than would fit in the window, a scroll bar would not appear to view additional results.  This issue is now fixed.
+
+**Application Notes**
+
+1. We don't know which version of Chrome introduced the error.  No changes are needed to apply this change.
+
+<br/>
+
 ## PR 75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-05
 ### Initial support for Bootstrap 4 and JQuery 3.5.
 **Summary**
