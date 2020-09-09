@@ -1,18 +1,6 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
-## PR 74&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-05
-### Fix bug with Admin Participants page which affects Chrome browsers.
-**Summary**
-
-On Chrome browsers, if there were more results than would fit in the window, a scroll bar would not appear to view additional results.  This issue is now fixed.
-
-**Application Notes**
-
-1. We don't know which version of Chrome introduced the error.  No changes are needed to apply this change.
-
-<br/>
-
-## PR 75&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-05
+## PR 78&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-08
 ### Initial support for Bootstrap 4 and JQuery 3.5.
 **Summary**
 
@@ -24,6 +12,20 @@ Initial support for more flexible configuration for how your con uses Tracks and
 1. Add an entry for "TRACK_TAG_USAGE" in your `db_name.php` configuration file and select one of the four options described in `db_name_sample.php`.
 
 <br/>
+
+## PR 77&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-08
+### Fix bug with Admin Participants page which affects Chrome browsers.
+**Summary**
+
+On Chrome browsers, if there were more results than would fit in the window, a scroll bar would not appear to view additional results.  This issue is now fixed.
+
+**Application Notes**
+
+1. We don't know which version of Chrome introduced the error.  No changes are needed to apply this change.
+
+<br/>
+
+Disregard PR's 74-76; They had bugs and were reverted.
 
 ## PR 72&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-08-30
 ### Tweak two previous db migration scripts.
@@ -124,7 +126,7 @@ Guzzle is necessary to use reCAPTCHA for self-service password reset.
 
 **Application Notes**
 
-This change is required for change [PR 66](#pr-662020-05-30).
+This change is required for change [PR 69](#pr-692020-06-18).
 
 <br/>
 
