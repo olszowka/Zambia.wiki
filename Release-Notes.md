@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-26
+### Fix bug with self service password reset mechanism
+**Summary**
+
+Small fix to code tracking self service password requests.
+
+**Application Notes**
+
+1. This change fixes a bug logging self service password requests when users enter bad data from [PR 69](#pr-692020-06-18).
+
+<br/>
+
 ## PR 78&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-08
 ### Initial support for Bootstrap 4 and JQuery 3.5.
 **Summary**
@@ -111,6 +123,7 @@ Users must know their badgeid/userid and have a valid email stored in the CongoD
     1. ... disable staff resetting user email because it is no longer necessary.
     1. ... create news users **without** a default initial password because that is no longer necessary.  Instead, have users use this password reset mechanism to set their initial password.
 1. This change fixes a bug with which allows staff page content to be displayed even if the user is logged out from change [PR 55](#pr-552020-04-13).
+1. This PR has a bug which triggers an error if a user attempts to reset their password and enters bad data more than once.  Apply [PR 81](#pr-812020-09-26) for the fix.
 
 
 <br/>
