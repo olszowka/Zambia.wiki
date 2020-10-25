@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 84&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-10-24
+### Fix bug with participant profile
+**Summary**
+
+Small fix to participants editing credentials on profile page when deployments uses non-numeric badgeids.
+
+**Application Notes**
+
+None.
+
+<br/>
+
 ## PR 81&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-26
 ### Fix bug with self service password reset mechanism
 **Summary**
@@ -9,6 +21,18 @@ Small fix to code tracking self service password requests.
 **Application Notes**
 
 1. This change fixes a bug logging self service password requests when users enter bad data from [PR 69](#pr-692020-06-18).
+
+<br/>
+
+## PR 79&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-09-22
+### Support configuration where php default timezone does not match mysql server default timezone
+**Summary**
+
+New parameter in `db_name.php` configuration file for the purpose of overriding MYSQL timezone.
+
+**Application Notes**
+
+1. If your php default timezone doesn't match your mysql server default timezone add an entry for "DB_DEFAULT_TIMEZONE" in your `db_name.php` configuration file specifying the time zone.  Your MySQL db will have to be configured for named time zones. See https://stackoverflow.com/questions/19023978/should-mysql-have-its-timezone-set-to-utc/19075291#19075291
 
 <br/>
 
