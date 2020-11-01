@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 85&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-11-01
+### Add page title to BS4 version of participant menu
+**Summary**
+
+Small non-functional layout change.
+
+**Application Notes**
+
+None.
+
+<br/>
+
 ## PR 84&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-10-24
 ### Fix bug with participant profile
 **Summary**
