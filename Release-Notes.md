@@ -1,5 +1,18 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 86&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-03
+### Add administrator page to edit custom text
+**Summary**
+
+There is now a new page for administrators to edit custom text.
+
+**Application Notes**
+
+1. Custom text may now be HTML.  The new page will let administrators insert HTML and assist with doing so.
+1. If you had existing entries in the CustomText table, ensure the values in the `page` column are correct.  The values in SampleDBase.dump are correct.
+
+<br/>
+
 ## PR 85&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-11-01
 ### Add page title to BS4 version of participant menu
 **Summary**
