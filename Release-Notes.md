@@ -1,17 +1,18 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
-## PR 86&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-03
+## PR 88&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-08
 ### Add administrator page to edit custom text
 **Summary**
 
-There is now a new page for administrators to edit custom text.
+There is now a new page for administrators to edit custom text.  Custom text may now be HTML.  The new page will let administrators insert HTML and assist with doing so.
 
 **Application Notes**
 
-1. Custom text may now be HTML.  The new page will let administrators insert HTML and assist with doing so.
-1. If you had existing entries in the CustomText table, ensure the values in the `page` column are correct.  The values in SampleDBase.dump are correct.
+1. If you had existing entries in the CustomText table, ensure the values in the `page` column are correct.  The values in SampleDBase.dump are correct.  Review the display of these entries on the relevant pages and edit in the tool as needed.  The wrapping element created by TinyMCE may now be required but be absent from one or more of your entries.  Saving an unedited entry in the tool will create the wrapper.
 
 <br/>
+
+Disregard PR's 86-87; They had bugs and were reverted.
 
 ## PR 85&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-11-01
 ### Add page title to BS4 version of participant menu
