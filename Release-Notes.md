@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 90&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-12
+### Fix Phases table capitalization in db creation scripts
+**Summary**
+
+This fixes a bug in the db creation scripts which had incorrect capitalization for the Phases table.  Also, now these scripts fully populate the PatchLog table.
+
+**Application Notes**
+
+This change affects new installations only.
+
+<br/>
+
 ## PR 88&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-08
 ### Add administrator page to edit custom text
 **Summary**
