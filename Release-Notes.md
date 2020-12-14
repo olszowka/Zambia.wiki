@@ -1,5 +1,19 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 91&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-14
+### Optionally require consent to collect and retain data from users
+**Summary**
+
+The change creates a message where Zambia users must consent to have data about them collected and retained in order to proceed to use Zambia.
+
+**Application Notes**
+
+1. Add an entry for "REQUIRE_CONSENT" in your `db_name.php` configuration file.
+1. Apply the db patch script `53_data_retention.sql` to your database.
+1. If you enable this feature, ensure the text on the consent page aligns with your convention's policies by using the "Edit Custom Text" page to edit the "Data Retention Consent" text.
+
+<br/>
+
 ## PR 90&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-12
 ### Fix Phases table capitalization in db creation scripts
 **Summary**
