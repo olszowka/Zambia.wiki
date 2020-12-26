@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
 
+## PR 92&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-26
+### Make enforcement of string character length policy limits multibyte aware.
+**Summary**
+
+This fixes a bug where enforcement of character length policy limits counted bytes rather than characters, i.e. it was unaware of multibyte characters.
+
+**Application Notes**
+
+None.
+
+<br/>
+
 ## PR 91&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-14
 ### Optionally require consent to collect and retain data from users
 **Summary**
