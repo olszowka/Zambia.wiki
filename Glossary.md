@@ -3,9 +3,13 @@
     a property of a session which represents a portion of the organizational structure of the con. Specifying the
 division of a session is merely to enable reports to be limited to a division for convenience.
 
+* **Kids Category**
+
+    a property of a session which represents age appropriateness of the content.  Conventions might use this information to schedule usher volunteers to keep children out of sessions with adult content.
+
 * **Publication Characteristic**
 
-    a property of a session which may be used for any purpose.  The set of possible publication characteristics is configurable and then each session may be designated as having any number of them or none.  Essentially they are tags.
+    old name for tags (in previous Zambia versions).
 
 * **Publication Status**
 
@@ -25,9 +29,12 @@ session using a projector should be limited to such a room.
 * **Session**
 
     anything which must be scheduled at a place and time. Examples are panels, events, and meetings. Some sessions are not published to attendees such as staff meetings or blocks of time to prepare a room.
+* **Tag**
+
+    a property of a session which represents a classification of the topic. Examples from SF&F conventions are literature, media, science, comics, etc.  A session may have any number of tags including none.
 * **Track**
 
-    a property of a session which represents a classification of the topic. Examples from SF&F conventions are literature, media, science, comics, etc.
+    a property of a session which represents a classification of the topic. Examples from SF&F conventions are literature, media, science, comics, etc.  A session may have one and only one track.
 
 * **Type**
 
