@@ -1,4 +1,4 @@
-Zambia does not have formal releases (yet) so this page is organized by pull request (PR) starting with most recent.
+Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2019-2020.  Also see newer release notes.
 
 ## PR 92&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2020-12-26
 ### Make enforcement of string character length policy limits multibyte aware.
