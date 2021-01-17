@@ -1,0 +1,3 @@
+# **EditUserPermRoles** permission atom
+
+All the other permission atoms should have one and only one row in the `PermissionAtoms` table, but the `EditUserPermRoles` atom may have multiple rows.  A row with an `elementid` of `NULL` represents the permission to grant or revoke any _Permission Role_, but a row with a specified `elementid` represents the permission to grant the _Permission Role_ of `permoleid = elementid`.  This mechanism allows granting the permission to control particular _Permission Roles_.
