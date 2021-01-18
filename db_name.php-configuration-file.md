@@ -78,9 +78,21 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     The IP address or machine name for Zambia to send email via SMTP.
 
-* **AUTOLOAD**
+* **SMTP_PORT**
 
-    The relative path to autoload.php which effectively points to the Swift email library.
+    Likely options are "587", "2525", "25", or "465".  See documentation for your mail relay service.
+
+* **SMTP_PROTOCOL**
+
+    Options are "", "SSL", or "TLS".  Blank/Default is no encryption. See documentation for your mail relay service.
+
+* **SMTP_USER**
+
+    Use "" to skip authentication. See documentation for your mail relay service.
+
+* **SMTP_PASSWORD**
+
+    Use "" to skip authentication. See documentation for your mail relay service.
 
 * **PREF_TTL_SESNS_LMT**
 
@@ -138,10 +150,6 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     Set to TRUE or FALSE.  This activates a hint on the login page which allows users to anonymously log in to create and view sessions as part of brainstorming process.  Should be used only if brainstorm functionality is activated.
 
-* **REG_URL**
-
-    The registration URL which will be shown to participants telling them where to update their contact information.
-
 * **USER_ID_PROMPT**
 
     The label which will be applied to the `badgeid` field in forms.  You may want to call it "User ID" instead of "Badge ID".
@@ -181,6 +189,28 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 * **DEFAULT_USER_PASSWORD**
 
     If your deployment creates users with a default password, specify it here.  
+
+* **TRACK_TAG_USAGE**
+
+    (This controls an option which is only partially implemented, but will be completed soon.)  At large enough conventions, there is a need to divide the work of program development.  Previously, this had been done by track and therefore many pages allowed searching and filtering based on track.  However sessions must have one and only one track, but may have any numbers of tags.  Therefore, some conventions many want to use tags instead to divide work.  This parameter has four options for specifying your convention's use of track and tag:
+
+1) `TAG_ONLY` -- Track field is not used and will be hidden where possible.
+1) `TAG_OVER_TRACK` -- Both fields are used, but primary sorting and filtering is by Tag.
+1) `TRACK_OVER_TAG` -- Both fields are used, but primary sorting and filtering is by Track.
+1) `TRACK_ONLY` -- Tag field is not used and will be hidden where possible.
+
+* **REQUIRE_CONSENT**
+
+    Display page to require _Data Collection Consent_ from all users
+
+* **USE_REG_SYSTEM**
+
+
+    Specifies whether Zambia users are created via an integration with a registration system.  If not, then there are GUIs for creating and editing users within Zambia.
+
+* **REG_PART_PREFIX**
+
+    If users are created within Zambia, this specifies an alphanumeric prefix to the badgeid (user id).  The portion following the prefix is a number which will increment for each new user.  The parameter can be empty string for no prefix.
 
 ### Vestigial Features
 
