@@ -10,6 +10,7 @@
 * [DetCon1](https://en.wikipedia.org/wiki/Detcon1) 2014 (NASFIC in Detroit)
 * [DisConIII](https://discon3.org) 2021 (Worldcon in Washington, DC)
 * [Lunacon](http://2017.lunacon.org) 2013-2014, 2016-2017 (Was not held in 2015 and not held since 2017)
+* [Philcon](https://philcon.org) 2020+
 * [Readercon](http://readercon.org) 2018-2019+
 
 
