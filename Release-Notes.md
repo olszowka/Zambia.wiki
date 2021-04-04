@@ -1,5 +1,18 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 96&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-04
+### Edit configuration tables directly in Zambia
+**Summary**
+
+1. There is a new page and corresponding permissions to edit configuration tables directly in Zambia.
+1. Starting with this PR, the db creation scripts will use the MySQL utfbmb4 character set which means Zambia schemas created with them can support all UTF8 characters including emoji recently added to the spec.
+
+**Application Notes**
+
+1. Apply the db patch script `58_roomhasset_key.sql` to your database.  Note, if you have non-standard permission/role configuration, you might need to tweak that script.  It will leave your schema with a table called `RoomHasSet_obsolete` which you may delete(drop) when you are satisfied the new code is working correctly.
+1. Apply the db patch script `59_config_edit_tables.sql` to your database.  Note, if you have non-standard permission/role configuration, you might need to tweak that script.  It will leave your schema with a table called `RegTypes_obsolete` which you may delete(drop) when you are satisfied the new code is working correctly.
+1. There are many new permission atoms.  You may want to review and tweak your permission configuration to grant them.  The script above grants the permission to edit any configuration tables to users with the role of `Administrator`.
+
 ## PR 95&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-03-14
 ### More bug fixes for PR 93.
 **Summary**
