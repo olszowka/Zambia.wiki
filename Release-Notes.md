@@ -1,5 +1,26 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 102&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-18
+### Long list of bug fixes and improvement of support for TAG_TRACK_USAGE 
+**Summary**
+
+1. Many scenarios now supported by TAG_TRACK_USAGE = TAG_ONLY
+    1. Can create session in Brainstorm (functions, but Track still displayed)
+    1. Track not displayed in Brainstorm sessions lists.
+    1. Track not displayed in Staff session search form.
+    1. Track not displayed in Staff session search results.
+1. "My Suggestions" page fixed, styling tweaked, and restored to menus.
+1. On page to add Zambia user, improve preservation of user inputs upon error condition.
+1. On command to update report menus, give warning if file permission issues are encountered.
+1. When running report, better handle scenario when report file is not found or is not parseable.
+1. Staff members report: Handle scenario where there is no default password.
+1. On Admin Participants page, fix issue with determining when page is dirty to warn the save is needed.
+1. On Admin Participants page, create CongoDumpHistory record on update if one didn't exist and improve error handling.
+
+**Application Notes**
+
+None.
+
 ## PR 96&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-04
 ### Edit configuration tables directly in Zambia
 **Summary**
