@@ -1,5 +1,17 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 104&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-24
+### For little bug fixes.
+**Summary**
+
+1. On grid scheduler, tweak CSS to fix flex problem appearing on Safari only.
+1. On add user page, fix computation of next available badgeid and fix reset button.
+1. On configuration tables page, fix issue with event listener being called multiple times.
+
+**Application Notes**
+
+None.
+
 ## PR 102&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-18
 ### Long list of bug fixes and improvement of support for TAG_TRACK_USAGE 
 **Summary**
