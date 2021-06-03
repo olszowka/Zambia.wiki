@@ -1,7 +1,7 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
 ## PR 104&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-24
-### For little bug fixes.
+### Four little bug fixes.
 **Summary**
 
 1. On grid scheduler, tweak CSS to fix flex problem appearing on Safari only.
