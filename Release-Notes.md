@@ -1,5 +1,15 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 105&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-05-07
+### Fix password bug.
+**Summary**
+
+Fix bug where on the participant welcome page, the password could get inadvertently set to empty string.
+
+**Application Notes**
+
+None.
+
 ## PR 104&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-04-24
 ### Four little bug fixes.
 **Summary**
