@@ -1,5 +1,16 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 108&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-03
+### Basic theming support.
+**Summary**
+
+Add optional configuration parameters to specify site-specific stylesheet or header image.
+
+**Application Notes**
+
+If you wish to theme your Zambia installation, add a custom stylesheet and/or header image and specify it in `db_name.php` configuration
+file with properties `CON_THEME`, `CON_HEADER_IMG`, and `CON_HEADER_IMG_ALT`.
+
 ## PR 105&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-05-07
 ### Fix password bug.
 **Summary**
