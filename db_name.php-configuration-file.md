@@ -212,6 +212,19 @@ Make a copy of the file `webpages/db_name_sample.php`, put it in the parent dire
 
     If users are created within Zambia, this specifies an alphanumeric prefix to the badgeid (user id).  The portion following the prefix is a number which will increment for each new user.  The parameter can be empty string for no prefix.
 
+* **CON_THEME**
+
+    If you wish customize the theming of your Zambia installation with a stylesheet, create that stylesheet and specify the path to it with this property.  Note, the stylesheet will be used only on pages which have been migrated to BS4.  Leave this property as `""` to have no custom theming.
+
+* **CON_HEADER_IMG**
+
+    If you wish your Zambia installation to use its own header image, specify the path to it with this property. Leave this property as `""` to have no custom image.
+
+* **CON_HEADER_IMG_ALT**
+
+    If you wish your Zambia installation to use its own header image, specify the alt text for it with this property. Leave this property as `""` to have no custom image.
+
+
 ### Vestigial Features
 
 Features linking here have not been used, tested, or supported in many years so may not work reliably.
