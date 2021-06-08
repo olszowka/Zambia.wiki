@@ -1,5 +1,21 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 118&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-08
+### Updates to more pages.
+**Summary**
+
+* The site-wide background was lightened to increate contrast of text upon it.
+* These pages were updated to bootstrap 4.
+    * Participant my schedule
+    * Participant my interests
+    * Participant my suggestions
+    * Staff reports in category
+    * Staff session counts
+
+**Application Notes**
+
+None.
+
 ## PR 115&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-05
 ### Updates to staff and participant overview pages.
 **Summary**
