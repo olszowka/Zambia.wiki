@@ -1,5 +1,15 @@
 Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021.  Also see [older release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
+## PR 119&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-13
+### Fix bug in configuration table editor when more than one row was edited or inserted.
+**Summary**
+
+No more details.
+
+**Application Notes**
+
+None.
+
 ## PR 118&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-08
 ### Updates to more pages.
 **Summary**
