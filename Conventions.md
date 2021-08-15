@@ -4,7 +4,7 @@
 * [Anticipation](https://www.anticipationsf.ca) 2009 (Worldcon in Montreal)
 * [Arisia](https://www.arisia.org) 2007-2021+
 * [Balticon](https://www.balticon.org/wp54/) 2018-2021+
-* [Capricon](https://www.capricon.org) 2017-2019+
+* [Capricon](https://www.capricon.org) 2017-2022+
 * [Confluence](http://parsec-sff.org/confluence/) 2017-2019+ ???
 * [CostumeCon 37](http://costumecon37.com) 2019
 * [CostumeCon 40](https://costume-con40.org) 2022
