@@ -16,4 +16,5 @@
 * [Philcon](https://philcon.org) 2020-2021+
 * [Readercon](http://readercon.org) 2018-2019+
 
+This is a partial list.  Please let the Zambia developers know of other conventions or confirm more recent use of ones listed here.
 
