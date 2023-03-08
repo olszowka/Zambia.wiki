@@ -15,5 +15,16 @@ Also see
 
 **Application Notes**
 
-None.
+<br/>
 
+## PR 155&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-03-08
+### Documentation changes only.
+
+**Summary**
+
+* Update README to reflect current versions of dependencies and point to installation doc.
+* Convert installation doc to markdown and improve
+
+**Application Notes**
+
+None.
