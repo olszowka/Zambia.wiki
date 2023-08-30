@@ -3,6 +3,18 @@ Zambia does not have formal releases (yet) so release notes are organized by PR.
 Also see
 * [release notes 2021-2022](https://github.com/olszowka/Zambia/wiki/Release-Notes-2021–2022)
 * [release notes 2019-2020](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020)
+
+## No PR -- Merge directly to master branch &nbsp;&nbsp;2023-08-29
+### Fix bug on My Availability page
+
+**Summary**
+
+Don't validate fasttrack question when it is disabled by configuration.
+
+**Application Notes**
+
+None.
+
 ## PR 154&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2023-03-05
 ### Various bug fixes and small improvements.
 
