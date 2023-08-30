@@ -4,17 +4,6 @@ Also see
 * [recent release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes)
 * [release notes 2019-2020](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
-## No PR -- Merge directly to master branch &nbsp;&nbsp;2023-08-29
-### Fix bug on My Availability page
-
-**Summary**
-
-Don't validate fasttrack question when it is disabled by configuration.
-
-**Application Notes**
-
-None.
-
 ## PR 119&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-13
 ### Fix bug in configuration table editor when more than one row was edited or inserted.
 **Summary**
