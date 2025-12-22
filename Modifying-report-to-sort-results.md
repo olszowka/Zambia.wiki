@@ -6,7 +6,7 @@ In order to enable and configure DataTables for a report (which adds sorting, pa
 3. Add $report['columns'] = array(...) to the specification of the report.  There must be an element of this array for each column in the table, though null is an acceptable element.
 4. Configure a column by making a subarray for the column (as a element of the array above)
 5. Example options are "visible", "orderable", "orderData", "Width"
-6, See options.columns in https://datatables.net/reference/option/ for more details
+6. See options.columns in https://datatables.net/reference/option/ for more details
 
 
 Example:
