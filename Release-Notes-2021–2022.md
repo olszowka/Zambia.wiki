@@ -2,6 +2,7 @@ Zambia does not have formal releases (yet) so release notes are organized by PR.
 
 Also see
 * [recent release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes)
+* [release notes 2023](https://github.com/olszowka/Zambia/wiki/Release-Notes-2023).
 * [release notes 2019-2020](https://github.com/olszowka/Zambia/wiki/Release-Notes-2019–2020).
 
 ## PR 119&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2021-06-13
