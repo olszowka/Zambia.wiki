@@ -1,0 +1,1 @@
+[Release Notes](../blob/master/Documentation/Version%202.0%20Release%20Notes%20--%202026-07-05.md) are now found within the repo.
