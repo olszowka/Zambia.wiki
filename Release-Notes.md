@@ -1,1 +1,1 @@
-[Release Notes](../blob/master/Documentation/Version%202.1%20Release%20Notes%20--%202026-08-17.md) are now found within the repo.
+[Release Notes](../blob/master/Documentation/Version%202.2%20Release%20Notes%20--%202026-10-30.md) are now found within the repo.
