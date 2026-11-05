@@ -1,4 +1,4 @@
-Zambia does not have formal releases (yet) so release notes are organized by PR.  This page contains all release notes from 2021. There were none in 2022.
+During these years, Zambia did not have formal releases so release notes are organized by PR.  This page contains all release notes from 2021. There were none in 2022.
 
 Also see
 * [recent release notes](https://github.com/olszowka/Zambia/wiki/Release-Notes)
